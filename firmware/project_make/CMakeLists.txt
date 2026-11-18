@@ -70,7 +70,7 @@ else()
     -Wl,-Map=${PROJECT_NAME}.map ${EXTRA_LINK_OPTIONS})
 endif()
 
-# 生成 .hex / .bin，并打印 Flash / RAM 用量（论文表 11）
+# 生成 .hex / .bin，并打印 Flash / RAM 用量（论文表 6，补充材料表 S12）
 set(OBJCOPY_EXE ${CMAKE_OBJCOPY})
 set(SIZE_EXE ${CMAKE_SIZE})
 if(NOT SIZE_EXE)

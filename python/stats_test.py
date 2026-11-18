@@ -1,5 +1,5 @@
 """
-显著性检验（论文表 7）
+显著性检验（论文表 5）
 ============================
 把 C1、C2、P 三个场景的 results/tta_<场景>_main.csv 合并，按“目标域 × 随机种子”配对，
 对参考方法（默认 M3L1，可用 --ref M3 改）与其他每个方法做 Wilcoxon 符号秩检验（双侧，正态近似含并列校正），
@@ -9,8 +9,8 @@
 用法：python stats_test.py                  （默认场景 C1 C2 P，缺少的场景跳过）
       python stats_test.py --scenarios C1 C2
       python stats_test.py --ref M3
-      python stats_test.py --held-out      （只用留出目标域，论文表 7 下半部分）
-若有 results/tta_<场景>_supp.csv，自动加入 B2*（开发集选定 α=0.1 的 α-BN），与论文表 7 一致（Holm 校正含 9 个比较）。
+      python stats_test.py --held-out      （只用留出目标域，论文表 5 下半部分）
+若有 results/tta_<场景>_supp.csv，自动加入 B2*（开发集选定 α=0.1 的 α-BN），与论文表 5 一致（Holm 校正含 9 个比较）。
 输出：results/stats_wilcoxon.csv
 说明：配对数太少（< 6）时 Wilcoxon 检验无法得到 p < 0.05，结果仅供参考，论文中要如实写明配对数。
 """

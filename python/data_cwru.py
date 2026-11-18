@@ -129,7 +129,7 @@ if __name__ == "__main__":
     print("风扇端 FE 通道检查：" + ("全部存在" if not miss else f"缺失 {len(miss)} 个"))
     for m in miss:
         print("  " + m)
-    # 论文表 2 需要的目标域窗口数
+    # 论文表 1 需要的目标域窗口数
     if not miss:
         print("目标域 C1（风扇端 FE，0–3 HP，同步记录划分）：")
         summary(build_cwru_target((0, 1, 2, 3), "FE", synchronous=True))

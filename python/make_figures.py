@@ -8,6 +8,9 @@
   图 7  E5 假设 A 检查：各层的尺度 R² 与均值 R²（每个目标域一条线）         ← tta_<场景>_e5_allseeds.json
   图 8  E4 校准前 k 层与准确率                                             ← tta_<场景>_ablation.csv
 （图 1 方法框架、图 2 硬件平台照片由作者绘制/拍摄）
+下面和代码注释里的“图 3–8”是输出文件名中的内部编号；在论文中对应：
+  fig3_theory_synthetic → 补充材料图 S1；fig4_main → 图 S2；fig5_contamination → 论文图 3；
+  fig6_windows → 图 S4；fig7_assumption_a → 图 S5；fig8_layers → 图 S3
 缺少哪个文件就跳过哪张图。
 
 用法：python make_figures.py                  （默认场景 C1 C2 P）

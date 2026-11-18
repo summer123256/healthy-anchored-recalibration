@@ -2,7 +2,7 @@
 
 Code for the paper **"Healthy-Data-Only, Gradient-Free On-Device Recalibration of an Integer-Only Vibration Fault Classifier on a 20 KB-RAM Microcontroller"**.
 
-The supplementary material of the paper (synthetic-data validation, α sensitivity of α-BN, macro-F1, additional figures, the JNU check, per-target statistics, gain limits and confusion matrices) is in [`docs/Supplementary_material.pdf`](docs/Supplementary_material.pdf).
+The supplementary material of the paper (synthetic-data validation, α sensitivity of α-BN, macro-F1, additional figures, the JNU check, per-target statistics, gain limits and confusion matrices, and the detailed tables moved from the paper: Tables S8–S14) is in [`docs/Supplementary_material.pdf`](docs/Supplementary_material.pdf).
 
 A tiny 1-D CNN is trained on bearing vibration data, quantised to int8 and run on an STM32F103C8T6 (72 MHz Cortex-M3, 20 KB RAM, no FPU). After a domain shift, the board recalibrates the first convolutional layer using only 32 healthy-condition windows: per-channel accumulator statistics are aligned to healthy-class anchors computed offline, and the correction is folded into the integer bias and requantisation multiplier (method **M3L1**). No labels, no gradients, no floating point.
 
@@ -55,8 +55,8 @@ python experiments_tta.py --scenario C2 --supplement --use-ckpt
 python experiments_tta.py --scenario P  --supplement --use-ckpt
 python experiments_tta.py --gate                         # pre-registered success criteria
 python b2_tuned_report.py                                # selects alpha for B2* on the development targets
-python stats_test.py                                     # Wilcoxon + Holm, all 7 targets (Table 7, top)
-python stats_test.py --held-out                          # held-out targets only (Table 7, bottom)
+python stats_test.py                                     # Wilcoxon + Holm, all 7 targets (Table 5, top)
+python stats_test.py --held-out                          # held-out targets only (Table 5, bottom)
 python stats_test.py --ref M3                            # statistics for M3
 python make_figures.py --paper --lang en                 # Fig. 3 and Figs. S1-S5 (use --lang zh for Chinese labels)
 python run_m1l1.py --use-ckpt                            # M1L1 control: first layer only, all-class anchor
@@ -79,22 +79,22 @@ Where each result appears in the paper:
 | Result file (`results/`) | Paper |
 |---|---|
 | `theory_check.json` | Table S1, Fig. S1 (`fig3_theory_synthetic`) |
-| `tta_<scenario>_e0.csv`, `tta_<scenario>_supp.csv` | Table 5 |
-| `tta_<scenario>_main.csv`, `tta_<scenario>_summary.csv` | Table 6, Table S3, Fig. S2 (`fig4_main`) |
-| `stats_wilcoxon_M3L1.csv`, `stats_wilcoxon_M3L1_heldout.csv` | Table 7 |
-| `tta_<scenario>_supp.csv`, `b2_tuned_report.json` | Table S2 and B2\* in Tables 6–7 |
-| `tta_<scenario>_ablation.csv` | Table 8, Fig. 3 (`fig5_contamination`), Figs. S3 (`fig8_layers`) and S4 (`fig6_windows`) |
-| `tta_<scenario>_e5_allseeds.json` | Table 9, Fig. S5 (`fig7_assumption_a`) |
-| `tta_m1l1.csv`, `tta_m1l1_e0.csv`, `tta_m1l1_check.json` | M1L1 in Section 5.1–5.2, Table 8, Table S4 |
+| `tta_<scenario>_e0.csv`, `tta_<scenario>_supp.csv` | Table 3 |
+| `tta_<scenario>_main.csv`, `tta_<scenario>_summary.csv` | Table 4, Table S14, Table S3, Fig. S2 (`fig4_main`) |
+| `stats_wilcoxon_M3L1.csv`, `stats_wilcoxon_M3L1_heldout.csv` | Table 5 |
+| `tta_<scenario>_supp.csv`, `b2_tuned_report.json` | Table S2 and B2\* in Tables 4–5 |
+| `tta_<scenario>_ablation.csv` | Table S10, Fig. 3 (`fig5_contamination`), Figs. S3 (`fig8_layers`) and S4 (`fig6_windows`) |
+| `tta_<scenario>_e5_allseeds.json` | Section 5.4, Table S13, Fig. S5 (`fig7_assumption_a`) |
+| `tta_m1l1.csv`, `tta_m1l1_e0.csv`, `tta_m1l1_check.json` | M1L1 in Section 5.1–5.2, Table S10, Table S4 |
 | `tta_J_*.csv`, `tta_J_source.json`, `tta_m1l1_J*.csv`, `tta_m1l1_J_check.json` | Section 5.2 (5), Table S5 and Section S6 |
 | `clip_confusion/clip_summary.txt`, `clip_confusion/*.csv`, `clip_confusion/confusion_*.png` | Section 3.3 (gain limits), Section 5.2, Section S8, Table S7, Fig. S6 |
-| build output, `table11_mcu.csv`, `export/<model>/hil_*.json` | Tables 10 and 11 |
+| build output, `table11_mcu.csv`, `export/<model>/hil_*.json` | Table 6, Tables S11 and S12 |
 
 The source models are saved as `checkpoints/tta_<scenario>_s<seed>_e60.pt`.
 
 `run_m1l1.py` also recomputes M3L1 with the same calibration windows and checks it against `tta_<scenario>_main.csv` (`tta_m1l1_check.json`). Every on-board calibration starts from the factory parameters, so repeated calibrations do not accumulate.
 
-## 2. On-board experiment (Section 5.5, Tables 10–11)
+## 2. On-board experiment (Section 5.5, Table 6; Tables S11–S12)
 
 Hardware: STM32F103C8T6 minimum system board, ST-Link V2, USB-to-UART module (CH340). Wiring:
 
