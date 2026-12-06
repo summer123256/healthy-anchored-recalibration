@@ -1,0 +1,56 @@
+{
+  "source": "two UM25 runs on 2026-12-06 (local); timing from 30 s run (60 s run's 32-bit cycle sum overflowed)",
+  "clock_hz": 72000000.0,
+  "ms_per_inference_incl_preprocess": 107.13,
+  "n_inference_30s": 281,
+  "ms_per_calibration_M3L1_32win": 1199.8,
+  "n_calibration_30s": 26,
+  "calib_status": 0,
+  "stack_peak_bytes": 376,
+  "static_ram_data_bss_bytes": 13540,
+  "ram_total_bytes": 20480,
+  "runs": [
+    {
+      "run": "run30s",
+      "V": 5.008,
+      "I_idle_mA": 19.5,
+      "I_inf_mA": 23.2,
+      "I_cal_mA": 19.6,
+      "P_idle_mW": 97.656,
+      "P_inf_mW": 116.1856,
+      "P_cal_mW": 98.1568,
+      "E_inf_board_mJ": 12.447,
+      "E_inf_above_idle_mJ": 1.9851,
+      "E_cal_board_mJ": 117.7685,
+      "E_cal_above_idle_mJ": 0.6009
+    },
+    {
+      "run": "run60s",
+      "V": 5.01,
+      "I_idle_mA": 19.3,
+      "I_inf_mA": 23.4,
+      "I_cal_mA": 20.6,
+      "P_idle_mW": 96.693,
+      "P_inf_mW": 117.234,
+      "P_cal_mW": 103.206,
+      "E_inf_board_mJ": 12.5593,
+      "E_inf_above_idle_mJ": 2.2006,
+      "E_cal_board_mJ": 123.8266,
+      "E_cal_above_idle_mJ": 7.8143
+    }
+  ],
+  "mean": {
+    "V": 5.009,
+    "I_idle_mA": 19.4,
+    "I_inf_mA": 23.3,
+    "I_cal_mA": 20.1,
+    "P_idle_mW": 97.174,
+    "P_inf_mW": 116.71,
+    "P_cal_mW": 100.681,
+    "E_inf_board_mJ": 12.503,
+    "E_inf_above_idle_mJ": 2.093,
+    "E_cal_board_mJ": 120.798,
+    "E_cal_above_idle_mJ": 4.208
+  },
+  "note": "Whole Blue Pill board (regulator, power LED, MCU at 72 MHz, ADXL345 module) from USB 5 V via UM25; ST-Link disconnected; USB-TTL GND/TX/RX only. 'Idle' = MCU busy-waiting for commands at 72 MHz (no sleep). Currents read by eye from UM25 display, 0.1 mA resolution."
+}
