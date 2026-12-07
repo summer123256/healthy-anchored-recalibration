@@ -29,14 +29,17 @@ The diagnosis used source data and pilot recordings only. No target data were us
 ## 3. Changes in version 3
 
 1. **Fixed position.**
-   - Two thin books (about 2 cm) lie flat on the cabinet floor, one against the back wall and one against the right wall.
-   - The stand's two back legs rest against the back book, and its right legs against the right book.
-   - The aluminium plate, the sensor and all cables are clear of the walls and the books (checked by eye and with a sheet of paper).
-   - The books stay in place until all version-3 recordings are finished.
+   - The stand is placed on the living-room walnut table (the table used for versions 1 and 2), at least 10 cm from the table edges.
+   - An L-shaped masking-tape mark is placed on the table at the outer corner of each of the four legs.
+   - Before every segment, each leg is set back onto its mark.
+   - Only the legs touch the table. The plate, the sensor and the cables touch nothing else.
+   - The marks stay in place until all version-3 recordings are finished.
+
+   Revision note (2026-12-07, before any version-3 data were recorded): the first draft placed the stand in a corner of a study cabinet, with book stops. This was abandoned because the cabinet board resonated audibly with the fan running.
 2. **The same handling before every segment, for every class.** Before every segment:
    - unplug the fan;
    - set the class state;
-   - push the stand 1–2 cm away from the stops and back until the legs touch them;
+   - lift the stand slightly, move it 1–2 cm and set it back with each leg on its mark;
    - take the hands off and plug the fan in;
    - set the gear;
    - wait 1 min, then record 30 s.
