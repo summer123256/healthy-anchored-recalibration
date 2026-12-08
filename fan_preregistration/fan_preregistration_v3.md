@@ -30,16 +30,18 @@ The diagnosis used source data and pilot recordings only. No target data were us
 
 1. **Fixed position.**
    - The stand is placed on the living-room walnut table (the table used for versions 1 and 2), at least 10 cm from the table edges.
-   - An L-shaped masking-tape mark is placed on the table at the outer corner of each of the four legs.
-   - Before every segment, each leg is set back onto its mark.
-   - Only the legs touch the table. The plate, the sensor and the cables touch nothing else.
-   - The marks stay in place until all version-3 recordings are finished.
+   - Two heavy books (about 2–3 cm thick) lie flat on the table as stops: one behind the stand and one to its right.
+   - Before every segment, the stand is set back so that both back legs touch the back book and the front-right leg touches the right book.
+   - The aluminium plate overhangs the books without touching them. Apart from these leg–book contacts, the stand touches only the table, and the plate, the sensor and the cables touch nothing.
+   - The outer corners of both books are marked on the table, and the books' position is checked against the marks before every segment.
+   - The books and marks stay in place until all version-3 recordings are finished.
 
-   Revision note (2026-12-07, before any version-3 data were recorded): the first draft placed the stand in a corner of a study cabinet, with book stops. This was abandoned because the cabinet board resonated audibly with the fan running.
+   Revision note (2026-12-07, before any version-3 data were recorded): the first draft placed the stand in a corner of a study cabinet, with book stops against the walls. This was abandoned because the cabinet board resonated audibly with the fan running.
 2. **The same handling before every segment, for every class.** Before every segment:
    - unplug the fan;
    - set the class state;
-   - lift the stand slightly, move it 1–2 cm and set it back with each leg on its mark;
+   - check that the books are on their marks;
+   - move the stand 1–2 cm away from the books and set it back against them;
    - take the hands off and plug the fan in;
    - set the gear;
    - wait 1 min, then record 30 s.
