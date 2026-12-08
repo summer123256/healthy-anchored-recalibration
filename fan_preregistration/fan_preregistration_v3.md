@@ -70,8 +70,8 @@ The diagnosis used source data and pilot recordings only. No target data were us
 
 | Domain | Condition | Rounds | Role |
 |---|---|---|---|
-| S0 s1 | gear 4, day 1 | 8 (3 segments each) | source |
-| S0 s2 | gear 4, a later day, same mounting | 3 | target, no intended shift; round-1 Normal segment = calibration, excluded from testing |
+| S0 s1 | gear 4, session 1 | 8 (3 segments each) | source |
+| S0 s2 | gear 4, session 2 (see below), same mounting | 3 | target, no intended shift; round-1 Normal segment = calibration, excluded from testing |
 | F4 | gear 2 | 4 (Normal calibration segment + 3 test segments each) | target, speed shift |
 | F1 | gear 4, sensor removed and re-mounted at P1 on a 1 mm double-sided silicone pad | 4 (as F4) | target, re-mounting shift |
 
@@ -80,10 +80,12 @@ The order is:
 1. S0 s1;
 2. source gate (Section 6);
 3. F4;
-4. S0 s2 on a later day;
+4. S0 s2 as a separate session on the same day, starting at least 3 h after the last S0 s1 segment. Before it, the fan is unplugged for at least 1 h and the stand is lifted off the table and set back against the books;
 5. F1 last, because re-mounting the sensor cannot be undone.
 
-Each session starts with a 10 min warm-up.
+Each session (S0 s1, F4, S0 s2, F1) starts with a 10 min warm-up.
+
+Revision note (2026-12-08, before any version-3 data were recorded): S0 s2 was first planned for a later day. It was moved to a later session on the same day so that all version-3 data can be recorded on one day. This makes S0 s2 a weaker no-shift control than a different-day session, and it will be reported as a same-day control.
 
 ## 6. Source gate and stopping rule
 
